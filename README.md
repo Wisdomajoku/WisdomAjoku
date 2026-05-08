@@ -1,27 +1,27 @@
-<h1>Hi, I'm Wisdom! <br/><a href="https://www.linkedin.com/in/wisdomaj/">Cybersecurity Professional</a>, <a href="https://www.linkedin.com/in/wisdomaj/"> </h1>
+# Hi, I'm Wisdom 👋
 
-<h2>👨‍💻 Cybersecurity Projects:</h2>
-  <h1>Technical Projects</h1>
+**Cybersecurity Professional** — SOC analyst, penetration tester, and bootcamp instructor (4 cohorts). Currently specializing in AI/LLM application security.
 
-- <b> - [Web Traffic Analysis using Splunk Siem](https://github.com/WisdomAjoku7/Web-Traffic-Analysis-using-Splunk-Siem) </b>
-- <b> - [Login Security  Analysis and Visualization Dashboard using Splunk Siem](https://github.com/WisdomAjoku7/Login-Analysis-and-Visualization-Dashboard-using-Splunk-Siem) </b>
-- <b> - [Malicious Email Simulation and Analysis](https://github.com/WisdomAjoku7/Malicious-Email-Simulation) </b>
-- <b> - [Trustwallet Phishing Analysis ](https://github.com/Wisdomajoku/trustwallet-phishing-analysis) </b>
+## 🔒 Current focus
 
-<h1>Non-Technical Projects</h1>
-<b><a href="https://github.com/WisdomAjoku7/T-Mobile-Data-Breach-2023-">T-Mobile Data Breach of 2023</a></b>
+- AI red team & LLM security — OWASP LLM Top 10, MITRE ATLAS, prompt injection
+- Building public writeups of LLM red team engagements
+- Tools: NVIDIA Garak, Microsoft PyRIT, Burp Suite, Promptfoo
 
-<b><a href="https://github.com/WisdomAjoku7/Ivanti-VPN-Attack-Case-Study">Ivanti VPN Attack Case Study</a></b>
+## 👨‍💻 Technical Projects
 
+- [Web Traffic Analysis using Splunk SIEM](https://github.com/Wisdomajoku/Web-Traffic-Analysis-using-Splunk-Siem)
+- [Login Security Analysis & Visualization Dashboard (Splunk SIEM)](https://github.com/Wisdomajoku/Login-Analysis-and-Visualization-Dashboard-using-Splunk-Siem)
+- [Malicious Email Simulation and Analysis](https://github.com/Wisdomajoku/Malicious-Email-Simulation)
+- [Trustwallet Phishing Analysis](https://github.com/Wisdomajoku/trustwallet-phishing-analysis)
+- [AI Red Team Learning Journey](https://github.com/Wisdomajoku/ai-redteam-journey) *(coming soon)*
 
+## 📝 Case Studies
 
+- [T-Mobile Data Breach 2023](https://github.com/Wisdomajoku/T-Mobile-Data-Breach-2023-)
+- [Ivanti VPN Attack Case Study](https://github.com/Wisdomajoku/Ivanti-VPN-Attack-Case-Study)
 
-<h2>I'm currently working on </h2>
+## 🤳 Connect
 
-- <b> - Setting up a VPN server </b>
-
-<h2> 🤳 Connect with me:</h2>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/wisdomaj)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:wisdomajokuu@gmail.com)
-
+- LinkedIn: [linkedin.com/in/wisdomaj](https://linkedin.com/in/wisdomaj)
+- Email: wisdomajokuu@gmail.com
