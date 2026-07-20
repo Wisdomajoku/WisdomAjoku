@@ -1,27 +1,50 @@
 # Hi, I'm Wisdom 👋
 
-**Cybersecurity Professional** — SOC analyst, penetration tester, and bootcamp instructor (4 cohorts). Currently specializing in AI/LLM application security.
+**AI Application Security | AI Red Teaming | Security Research**
 
-## 🔒 Current focus
+Cybersecurity professional with experience in security operations, penetration testing, and technical instruction. My current focus is **AI Application Security** and **AI Red Teaming**, where I assess AI-enabled applications, agentic systems, and the infrastructure they rely on.
 
-- AI red team & LLM security — OWASP LLM Top 10, MITRE ATLAS, prompt injection
-- Building public writeups of LLM red team engagements
-- Tools: NVIDIA Garak, Microsoft PyRIT, Burp Suite, Promptfoo
+---
+
+## 🔒 Current Focus
+
+- **AI Application Security:** Assessing AI-enabled applications and agentic systems to identify weaknesses across the full execution path, from user interaction to backend enforcement.
+- **AI Red Teaming & LLM Security:** Prompt injection, multi-turn adversarial testing, OWASP LLM Top 10 (2025), and MITRE ATLAS.
+- **Security Validation:** Combining automated assessments with manual verification to determine whether model-layer behaviors translate into exploitable application-layer vulnerabilities.
+- **Primary Tooling:** Microsoft PyRIT, NVIDIA Garak, Burp Suite, Python, and Git.
+
+---
 
 ## 👨‍💻 Technical Projects
 
-- [Web Traffic Analysis using Splunk SIEM](https://github.com/Wisdomajoku/Web-Traffic-Analysis-using-Splunk-Siem)
-- [Login Security Analysis & Visualization Dashboard (Splunk SIEM)](https://github.com/Wisdomajoku/Login-Analysis-and-Visualization-Dashboard-using-Splunk-Siem)
-- [Malicious Email Simulation and Analysis](https://github.com/Wisdomajoku/Malicious-Email-Simulation)
-- [Trustwallet Phishing Analysis](https://github.com/Wisdomajoku/trustwallet-phishing-analysis)
-- [AI Red Team Learning Journey](https://github.com/Wisdomajoku/ai-redteam-journey) *(coming soon)*
+- **AI Red Team Learning Journey (Active)**  
+  https://github.com/Wisdomajoku/ai-redteam-journey
 
-## 📝 Case Studies
+- **Web Traffic Analysis using Splunk SIEM**  
+  https://github.com/Wisdomajoku/Web-Traffic-Analysis-using-Splunk-Siem
 
-- [T-Mobile Data Breach 2023](https://github.com/Wisdomajoku/T-Mobile-Data-Breach-2023-)
-- [Ivanti VPN Attack Case Study](https://github.com/Wisdomajoku/Ivanti-VPN-Attack-Case-Study)
+- **Login Security Analysis & Visualization Dashboard (Splunk SIEM)**  
+  https://github.com/Wisdomajoku/Login-Analysis-and-Visualization-Dashboard-using-Splunk-Siem
 
-## 🤳 Connect
+- **Malicious Email Simulation and Analysis**  
+  https://github.com/Wisdomajoku/Malicious-Email-Simulation
 
-- LinkedIn: [linkedin.com/in/wisdomaj](https://linkedin.com/in/wisdomaj)
-- Email: wisdomajokuu@gmail.com
+- **Trust Wallet Phishing Analysis**  
+  https://github.com/Wisdomajoku/trustwallet-phishing-analysis
+
+---
+
+## 📝 Articles
+
+- **The Illusion of Prompt-Based Security: Exploiting Broken Object-Level Authorization (BOLA) in AI Agent Architectures**  
+  https://medium.com/@wisdomajokuu/the-illusion-of-prompt-based-security-exploiting-broken-object-level-authorization-bola-in-ai-fcf8b6156c9e
+
+- **What I Learned Running My First Capstone Project With Garak**  
+  https://medium.com/@wisdomajokuu/what-i-learned-running-my-first-capstone-project-with-garak-3fbf7b41cf7d
+
+---
+
+## 🤝 Connect
+
+- **LinkedIn:** https://linkedin.com/in/wisdomaj
+- **Email:** wisdomajokuu@gmail.com
