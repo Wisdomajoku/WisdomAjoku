@@ -37,7 +37,7 @@ Security professional specializing in **AI Application Security**, **AI Red Team
 - **[AI Red Team Learning Journey (Active)](https://github.com/Wisdomajoku/ai-redteam-journey)** - Structured methodologies, exploit scripts, and testing playbooks for LLM and agentic security.
 
 ### Foundational AppSec & Security Operations
-- **[Web Traffic Analysis using Splunk SIEM](https://github.com/Wisdomajoku/Web-Traffic-Analysis-using-Splunk-Siem)** - HTTP/HTTPS traffic anomaly detection and incident triage.
+- **[Web Traffic Analysis using Splunk SIEM](https://github.com/Wisdomajoku/Web-Traffic-Analysis-using-Splunk-Siem)** - web traffic anomaly detection.
 - **[Login Security Analysis & Visualization Dashboard](https://github.com/Wisdomajoku/Login-Analysis-and-Visualization-Dashboard-using-Splunk-Siem)** - Brute force and credential stuffing detection telemetry.
 - **[Malicious Email Simulation and Analysis](https://github.com/Wisdomajoku/Malicious-Email-Simulation)** - Threat analysis and artifact dissection.
 - **[Trust Wallet Phishing Analysis](https://github.com/Wisdomajoku/trustwallet-phishing-analysis)** - Threat actor infrastructure and campaign teardown.
