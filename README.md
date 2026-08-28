@@ -27,7 +27,7 @@ Security professional specializing in **AI Application Security**, **AI Red Team
 - **MCP & Agentic Infrastructure Security:** Auditing Enterprise MCP Gateways, JSON-RPC 2.0 transport vulnerabilities, Streamable HTTP implementations, tool poisoning, and context leakage.
 - **AI Application Security & Red Teaming:** Multi-turn jailbreaks, indirect prompt injection (IPI), confused deputy attacks, and mapping risks to the OWASP Top 10 for LLMs / MCP Top 10 and MITRE ATLAS.
 - **Application Security & API Pentesting:** Validating whether model outputs translate into exploitable backend vulnerabilities (BOLA/IDOR, SSRF, Command Injection, and Auth Context Stripping).
-- **Primary Tooling:** Burp Suite, Python, NVIDIA Garak, Microsoft PyRIT, FastAPI, Linux, and Git.
+- **Primary Tooling:** Burp Suite, Python, NVIDIA Garak, Microsoft PyRIT, FastAPI, Linux.
 
 ---
 
