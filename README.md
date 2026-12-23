@@ -1,9 +1,8 @@
-# Hi, I'm Wisdom 👋
+Hi, I'm Wisdom 👋
 
-**AI Application Security Engineer | AI Red Teamer | AppSec Practitioner**
+**AI Red Teamer | LLM, Agentic & MCP Security | Cybersecurity Analyst**
 
-Security professional specializing in **AI Application Security**, **AI Red Teaming**, and **Model Context Protocol (MCP) Infrastructure**. I assess AI-enabled systems across the entire execution boundary: from model-layer behaviors and agentic decision loops down to transport-level MCP gateways and backend APIs.
-
+I test AI-enabled applications across both the model layer and the supporting stack: prompt injection, jailbreaks, ReAct agent tool misuse, Model Context Protocol (MCP) servers and gateways, and the web and API layers underneath. Currently building deeper hands-on skills in Application Security.
 ---
 
 ## 🔬 Featured Security Research & Automated Test Suites
